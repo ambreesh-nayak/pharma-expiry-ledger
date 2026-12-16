@@ -1,0 +1,35 @@
+{
+  "kind": "expiry",
+  "title": "Pharma sample expiry ledger",
+  "description": "Synthetic non-medical sample lots; reviews never change real inventory.",
+  "decisions": [
+    "released",
+    "quarantined"
+  ],
+  "fields": [
+    {
+      "name": "lot",
+      "label": "Sample lot",
+      "example": "LOT-001",
+      "type": "text"
+    },
+    {
+      "name": "sku",
+      "label": "Sample material",
+      "example": "CARTON-DEMO",
+      "type": "text"
+    },
+    {
+      "name": "received",
+      "label": "Receipt date",
+      "example": "",
+      "type": "date"
+    },
+    {
+      "name": "expires",
+      "label": "Expiry date",
+      "example": "",
+      "type": "date"
+    }
+  ]
+}
